@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SundarSaaz - Cosmetic Products Resale</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f9f5f7;
+      color: #4a4a4a;
+    }
+    header {
+      background-color: #f8c1d7;
+      padding: 20px;
+      text-align: center;
+      color: #6b2150;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+    header p {
+      margin: 8px 0 0 0;
+      font-style: italic;
+      font-size: 1.2em;
+    }
+    nav {
+      background-color: #6b2150;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px 0;
+    }
+    nav a {
+      color: #f9f5f7;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1em;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(107, 33, 80, 0.15);
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .hero img {
+      max-width: 100%;
+      border-radius: 15px;
+    }
+    .categories {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .category {
+      background-color: #f8c1d7;
+      border-radius: 12px;
+      padding: 20px;
+      flex: 1 1 150px;
+      min-width: 140px;
+      text-align: center;
+      font-weight: bold;
+      color: #6b2150;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .category:hover {
+      background-color: #e494be;
+    }
+    .featured-products {
+      margin-bottom: 40px;
+    }
+    .product-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+    }
+    .product {
+      background-color: #fff0f6;
+      border-radius: 15px;
+      width: 220px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(107, 33, 80, 0.1);
+      text-align: center;
+    }
+    .product img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .product h3 {
+      margin: 0 0 10px 0;
+      color: #6b2150;
+    }
+    .product p {
+      margin: 0 0 8px 0;
+    }
+    .product button {
+      background-color: #6b2150;
+      border: none;
+      padding: 10px 15px;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    .product button:hover {
+      background-color: #502145;
+    }
+    footer {
+      text-align: center;
+      background-color: #6b2150;
+      color: #f9f5f7;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SundarSaaz</h1>
+  <p>Adorn Yourself, Touch the Soul</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Products</a>
+  <a href="#">About Us</a>
+  <a href="#">Blog</a>
+  <a href="#">Contact</a>
+</nav>
+
+<main>
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1350&q=80" alt="Cosmetics beauty banner"/>
+  </section>
+
+  <section class="categories" aria-label="Product Categories">
+    <div class="category">Skincare</div>
+    <div class="category">Makeup</div>
+    <div class="category">Haircare</div>
+    <div class="category">Fragrances</div>
+    <div class="category">Grooming</div>
+  </section>
+
+  <section class="featured-products" aria-label="Featured Products">
+    <h2>Featured Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1542838687-9d24fdca33d7?auto=format&fit=crop&w=400&q=80" alt="Lipstick" />
+        <h3>Matte Lipstick</h3>
+        <p>Rich color that lasts all day</p>
+        <p>₹499</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=400&q=80" alt="Face Cream" />
+        <h3>Hydrating Face Cream</h3>
+        <p>Lightweight, perfect for daily use</p>
+        <p>₹799</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1518684079-c863d2b8b71b?auto=format&fit=crop&w=400&q=80" alt="Perfume" />
+        <h3>Floral Perfume</h3>
+        <p>Fresh and long-lasting scent</p>
+        <p>₹699</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 SundarSaaz | All Rights Reserved
+</footer>
+
+</body>
+</html>
